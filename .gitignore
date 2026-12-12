@@ -1,0 +1,11 @@
+/out/
+/release/
+/build/
+/tmp/
+**/node_modules/
+**/__pycache__/
+*.pem
+*.key
+*.env
+*.log
+*.qlr.gz
