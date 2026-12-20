@@ -1,8 +1,8 @@
 {
-  "name": "@quiteer-assets/context7",
+  "name": "@quiai/loom-assets-context7",
   "version": "1.0.0",
   "private": true,
-  "description": "Pinned runtime dependencies for Quiteer Loom context7",
+  "description": "Pinned runtime dependencies for QuiAI Loom context7",
   "dependencies": {
     "@upstash/context7-mcp": "4.9.9"
   }

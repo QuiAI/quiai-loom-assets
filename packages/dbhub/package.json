@@ -1,8 +1,8 @@
 {
-  "name": "@quiteer-assets/dbhub",
+  "name": "@quiai/loom-assets-dbhub",
   "version": "1.0.0",
   "private": true,
-  "description": "Pinned runtime dependencies for Quiteer Loom dbhub",
+  "description": "Pinned runtime dependencies for QuiAI Loom dbhub",
   "dependencies": {
     "@bytebase/dbhub": "2.1.0"
   }

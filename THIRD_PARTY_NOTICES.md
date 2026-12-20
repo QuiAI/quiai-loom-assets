@@ -1,4 +1,4 @@
-# Third-party notices for Quiteer Loom runtime assets
+# Third-party notices for QuiAI Loom runtime assets
 
 This inventory covers the pinned Windows x64 payloads below. Each component retains its upstream license and copyright notices. License labels summarize package metadata. See the license and notice files distributed with each component for the terms, including separately licensed bundled code.
 

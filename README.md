@@ -1,6 +1,6 @@
-# Quiteer Loom 插件运行组件
+# QuiAI Loom 插件运行组件
 
-这里存放 [Quiteer Loom](https://github.com/TaiAiAc/quiteer-loom) 的插件依赖、锁文件和维护脚本。这里的 Release 只包含运行组件，不会更新桌面客户端。
+这里存放 [QuiAI Loom](https://github.com/QuiAI/quiai-loom) 的插件依赖、锁文件和维护脚本。这里的 Release 只包含运行组件，不会更新桌面客户端。
 
 支持组件下载的工作台可在「插件市场 → 插件详情 → 运行组件」中按需下载、检查更新或回退。首次提供 Windows x64 资源。组件供本机当前用户的所有工作区共用，保留各工作区的插件开关、配置和授权。
 
@@ -23,7 +23,7 @@
 ```powershell
 node scripts/check-versions.mjs
 node scripts/build-node.mjs
-py -3.12 scripts/build-graphify.py --bridge ..\quiteer-loom\modules\plugins\graphify\src\bridge.py
+py -3.12 scripts/build-graphify.py --bridge ..\quiai-loom\modules\plugins\graphify\src\bridge.py
 node scripts/pack.mjs
 ```
 
